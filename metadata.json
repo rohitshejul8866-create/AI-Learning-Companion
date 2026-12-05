@@ -1,0 +1,6 @@
+{
+  "name": "Mindstep AI Learning Companion",
+  "description": "Socratic AI Learning Companion for mastering Binary Search with interactive visualizer, step-by-step guidance, and real-time AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
